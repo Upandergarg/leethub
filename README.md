@@ -388,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Upandergarg/leethub/tree/master/0283-move-zeroes) |
 | [0289-game-of-life](https://github.com/Upandergarg/leethub/tree/master/0289-game-of-life) |
 | [0300-longest-increasing-subsequence](https://github.com/Upandergarg/leethub/tree/master/0300-longest-increasing-subsequence) |
+| [0307-range-sum-query-mutable](https://github.com/Upandergarg/leethub/tree/master/0307-range-sum-query-mutable) |
 | [0312-burst-balloons](https://github.com/Upandergarg/leethub/tree/master/0312-burst-balloons) |
 | [0347-top-k-frequent-elements](https://github.com/Upandergarg/leethub/tree/master/0347-top-k-frequent-elements) |
 | [0368-largest-divisible-subset](https://github.com/Upandergarg/leethub/tree/master/0368-largest-divisible-subset) |
@@ -500,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/Upandergarg/leethub/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Upandergarg/leethub/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Upandergarg/leethub/tree/master/0215-kth-largest-element-in-an-array) |
+| [0307-range-sum-query-mutable](https://github.com/Upandergarg/leethub/tree/master/0307-range-sum-query-mutable) |
 | [0347-top-k-frequent-elements](https://github.com/Upandergarg/leethub/tree/master/0347-top-k-frequent-elements) |
 | [0493-reverse-pairs](https://github.com/Upandergarg/leethub/tree/master/0493-reverse-pairs) |
 ## Binary Search Tree
@@ -525,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Upandergarg/leethub/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/Upandergarg/leethub/tree/master/0173-binary-search-tree-iterator) |
 | [0208-implement-trie-prefix-tree](https://github.com/Upandergarg/leethub/tree/master/0208-implement-trie-prefix-tree) |
+| [0307-range-sum-query-mutable](https://github.com/Upandergarg/leethub/tree/master/0307-range-sum-query-mutable) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Upandergarg/leethub/tree/master/0380-insert-delete-getrandom-o1) |
 ## Iterator
 |  |
@@ -623,10 +626,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/Upandergarg/leethub/tree/master/0307-range-sum-query-mutable) |
 | [0493-reverse-pairs](https://github.com/Upandergarg/leethub/tree/master/0493-reverse-pairs) |
 ## Segment Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/Upandergarg/leethub/tree/master/0307-range-sum-query-mutable) |
 | [0493-reverse-pairs](https://github.com/Upandergarg/leethub/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -770,4 +775,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Upandergarg/leethub/tree/master/0005-longest-palindromic-substring) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Upandergarg/leethub/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
