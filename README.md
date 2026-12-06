@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Upandergarg/leethub/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Upandergarg/leethub/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/Upandergarg/leethub/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Upandergarg/leethub/tree/master/0100-same-tree) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Upandergarg/leethub/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Upandergarg/leethub/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Upandergarg/leethub/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/Upandergarg/leethub/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/Upandergarg/leethub/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/Upandergarg/leethub/tree/master/0127-word-ladder) |
 | [0208-implement-trie-prefix-tree](https://github.com/Upandergarg/leethub/tree/master/0208-implement-trie-prefix-tree) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Upandergarg/leethub/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Upandergarg/leethub/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Upandergarg/leethub/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Upandergarg/leethub/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Upandergarg/leethub/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Upandergarg/leethub/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Upandergarg/leethub/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -574,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/Upandergarg/leethub/tree/master/0040-combination-sum-ii) |
+| [0079-word-search](https://github.com/Upandergarg/leethub/tree/master/0079-word-search) |
 | [0212-word-search-ii](https://github.com/Upandergarg/leethub/tree/master/0212-word-search-ii) |
 | [0494-target-sum](https://github.com/Upandergarg/leethub/tree/master/0494-target-sum) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/Upandergarg/leethub/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
@@ -605,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Upandergarg/leethub/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Upandergarg/leethub/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Upandergarg/leethub/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Upandergarg/leethub/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Upandergarg/leethub/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/Upandergarg/leethub/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Upandergarg/leethub/tree/master/0200-number-of-islands) |
