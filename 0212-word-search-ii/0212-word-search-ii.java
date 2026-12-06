@@ -30,7 +30,7 @@ class Solution {
             node.flag = true;
         }
 
-      public  void dfs(int i, int j, char[][] board, HashSet<String> ans, Node node, String s) {
+      public  void dfs(int i, int j, char[][] board, ArrayList<String> ans, Node node, String s) {
             //cheing boundry
             if (i < 0 || j < 0 ||
                     i >= board.length || j >= board[0].length)
@@ -49,8 +49,11 @@ class Solution {
             //adding ans
             s += board[i][j];
 
-            if (next.flag)
-                ans.add(s);
+            if (next.flag){
+                 ans.add(s);
+                 next.flag=false;
+            }
+               
 
             //deleteing
             char ch = board[i][j];
@@ -74,15 +77,15 @@ class Solution {
             t.insert(s);
         }
 
-        HashSet<String> ans = new HashSet<>();
+        ArrayList<String> ans = new ArrayList<>();
 
         for (int i = 0; i < board.length; i++) {
             for (int j = 0; j < board[0].length; j++) {
                 t.dfs(i, j, board, ans, t.root,"");
             }
         }
-        ArrayList<String> list = new ArrayList<>(ans);
-        return list;
+       
+        return ans;
 
     }
 }
