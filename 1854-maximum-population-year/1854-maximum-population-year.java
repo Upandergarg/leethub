@@ -1,3 +1,7 @@
+//use line sweep -> when have to get onverlaping max something
+
+//use line sweep+sort when tc is high, eg- meeting room2, then sort.
+
 class Solution {
     public int maximumPopulation(int[][] log) {
         int [] a= new int[2051];
