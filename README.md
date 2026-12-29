@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Upandergarg/leethub/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Upandergarg/leethub/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/Upandergarg/leethub/tree/master/0149-max-points-on-a-line) |
+| [0189-rotate-array](https://github.com/Upandergarg/leethub/tree/master/0189-rotate-array) |
 | [0343-integer-break](https://github.com/Upandergarg/leethub/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/Upandergarg/leethub/tree/master/0367-valid-perfect-square) |
 | [0368-largest-divisible-subset](https://github.com/Upandergarg/leethub/tree/master/0368-largest-divisible-subset) |
@@ -341,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Upandergarg/leethub/tree/master/0027-remove-element) |
 | [0061-rotate-list](https://github.com/Upandergarg/leethub/tree/master/0061-rotate-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Upandergarg/leethub/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/Upandergarg/leethub/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Upandergarg/leethub/tree/master/0283-move-zeroes) |
 | [0647-palindromic-substrings](https://github.com/Upandergarg/leethub/tree/master/0647-palindromic-substrings) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Upandergarg/leethub/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -412,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/Upandergarg/leethub/tree/master/0149-max-points-on-a-line) |
 | [0152-maximum-product-subarray](https://github.com/Upandergarg/leethub/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Upandergarg/leethub/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0189-rotate-array](https://github.com/Upandergarg/leethub/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Upandergarg/leethub/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Upandergarg/leethub/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/Upandergarg/leethub/tree/master/0212-word-search-ii) |
